@@ -8,5 +8,5 @@
 
 The 4DGSV dataset can be downloaded via Quark Cloud Drive:
 
-* **Download Link:** [Quark Cloud Drive]([link](https://pan.quark.cn/s/4ef2400be4c8))
+* **Download Link:** [Click here](https://pan.quark.cn/s/4ef2400be4c8)
 * **Extraction Code:** `jUk9`
