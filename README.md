@@ -2,4 +2,11 @@
 
 ## Updates
 
-* **By December 2026:** The dataset is planned for public release. The data are currently being organized and documented. (<u>BaiduNetdisk Link<u>)
+* **December 8, 2026:** The 4DGSV dataset is now publicly available!
+
+## Dataset Download
+
+The 4DGSV dataset can be downloaded via Quark Cloud Drive:
+
+* **Download Link:** [Quark Cloud Drive]([link](https://pan.quark.cn/s/4ef2400be4c8))
+* **Extraction Code:** `jUk9`
